@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/Munevaaar/task-maker/static/css/main.117ebefb.css",
-    "main.js": "/Munevaaar/task-maker/static/js/main.cc7e97eb.js",
-    "index.html": "/Munevaaar/task-maker/index.html",
-    "static/media/delete.svg": "/Munevaaar/task-maker/static/media/delete.135465cf5bcf2c606b970cdbad2d975b.svg",
-    "static/media/check.svg": "/Munevaaar/task-maker/static/media/check.9825c153107f9d5e811cd0c9ef9e4046.svg",
-    "main.117ebefb.css.map": "/Munevaaar/task-maker/static/css/main.117ebefb.css.map",
-    "main.cc7e97eb.js.map": "/Munevaaar/task-maker/static/js/main.cc7e97eb.js.map"
+    "main.css": "/task-maker/static/css/main.117ebefb.css",
+    "main.js": "/task-maker/static/js/main.9c7bf06a.js",
+    "index.html": "/task-maker/index.html",
+    "static/media/delete.svg": "/task-maker/static/media/delete.135465cf5bcf2c606b970cdbad2d975b.svg",
+    "static/media/check.svg": "/task-maker/static/media/check.9825c153107f9d5e811cd0c9ef9e4046.svg",
+    "main.117ebefb.css.map": "/task-maker/static/css/main.117ebefb.css.map",
+    "main.9c7bf06a.js.map": "/task-maker/static/js/main.9c7bf06a.js.map"
   },
   "entrypoints": [
     "static/css/main.117ebefb.css",
-    "static/js/main.cc7e97eb.js"
+    "static/js/main.9c7bf06a.js"
   ]
 }
