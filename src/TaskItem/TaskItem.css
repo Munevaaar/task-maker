@@ -1,0 +1,30 @@
+.TaskItem{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-top:14px;
+    padding:8px 12px;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 4px 16px rgba(15,23,42,.07);
+    transition:transform .2s,box-shadow .2s
+}
+
+.TaskItem:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 24px rgba(15,23,42,.12)
+}
+
+.TaskItem p{
+    flex:1;
+    min-width:0;
+    margin:10px 0;
+    font-size:17px;
+    line-height:1.5;
+    overflow-wrap:anywhere
+}
+
+.TaskItem p.TaskItem-p--complete{
+    text-decoration:line-through;
+    color:#94a3b8
+}

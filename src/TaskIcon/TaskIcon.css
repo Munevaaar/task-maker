@@ -1,0 +1,19 @@
+.Icon-container{
+    flex:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:40px;
+    height:40px;border-radius:50%;cursor:pointer;
+    transition:background .2s
+}
+
+.Icon-svg{width:20px;height:20px}
+
+.Icon-container-check:hover{background:#dcfce7}
+
+.Icon-container-check:hover .Icon-svg{fill:#16a34a}
+
+.Icon-container-delete:hover{background:#fee2e2}
+
+.Icon-container-delete:hover .Icon-svg{fill:#dc2626}

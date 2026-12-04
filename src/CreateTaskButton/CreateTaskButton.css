@@ -1,0 +1,16 @@
+.CreateTaskButton{
+    position:fixed;
+    right:24px;
+    bottom:24px;z-index:5;
+    width:60px;height:60px;
+    border:none;border-radius:50%;
+    background:linear-gradient(135deg,#6366f1,#06b6d4);
+    color:#fff;font-size:34px;line-height:1;
+    cursor:pointer;
+    box-shadow:0 10px 28px rgba(99,102,241,.45);
+    transition:transform .25s
+}
+
+.CreateTaskButton:hover{
+    transform:rotate(90deg) scale(1.08)
+}
