@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/task-maker/static/css/main.117ebefb.css",
-    "main.js": "/task-maker/static/js/main.9c7bf06a.js",
-    "index.html": "/task-maker/index.html",
-    "static/media/delete.svg": "/task-maker/static/media/delete.135465cf5bcf2c606b970cdbad2d975b.svg",
-    "static/media/check.svg": "/task-maker/static/media/check.9825c153107f9d5e811cd0c9ef9e4046.svg",
-    "main.117ebefb.css.map": "/task-maker/static/css/main.117ebefb.css.map",
-    "main.9c7bf06a.js.map": "/task-maker/static/js/main.9c7bf06a.js.map"
+    "main.css": "/static/css/main.606dcf7d.css",
+    "main.js": "/static/js/main.04661a1e.js",
+    "static/media/delete.svg": "/static/media/delete.e8bd3580fb36e5f08a0beb133f7c88e1.svg",
+    "static/media/check.svg": "/static/media/check.84eb664e732a7c3c2c0d6ba00a1d3720.svg",
+    "index.html": "/index.html",
+    "main.606dcf7d.css.map": "/static/css/main.606dcf7d.css.map",
+    "main.04661a1e.js.map": "/static/js/main.04661a1e.js.map"
   },
   "entrypoints": [
-    "static/css/main.117ebefb.css",
-    "static/js/main.9c7bf06a.js"
+    "static/css/main.606dcf7d.css",
+    "static/js/main.04661a1e.js"
   ]
 }
